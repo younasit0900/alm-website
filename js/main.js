@@ -41,6 +41,20 @@
       if (img.complete && img.naturalWidth === 0) fail(); else img.addEventListener('error', fail);
     });
 
+    // home: change the background with the section in view
+    var stage = document.querySelector('.bgstage');
+    if (stage) {
+      var bgs = stage.querySelectorAll('.bg'), secs = document.querySelectorAll('[data-bg]'), cur = 0, ticking = false;
+      function pick() {
+        ticking = false;
+        var mid = window.innerHeight / 2, idx = cur;
+        secs.forEach(function (s) { var r = s.getBoundingClientRect(); if (r.top <= mid && r.bottom >= mid) idx = +s.dataset.bg; });
+        if (idx !== cur && bgs[idx]) { bgs[cur].classList.remove('on'); bgs[idx].classList.add('on'); cur = idx; }
+      }
+      window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(pick); } }, { passive: true });
+      pick();
+    }
+
     // reveal on scroll
     var els = document.querySelectorAll('.rv');
     if ('IntersectionObserver' in window) {
