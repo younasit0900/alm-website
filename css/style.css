@@ -9,7 +9,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--font);color:var(--text);background:#151515 url(../images/leather-tile.jpg) repeat;line-height:1.75;font-size:17px}
+body{font-family:var(--font);color:var(--text);background:#151515 url(../images/leather-tile.webp) repeat;line-height:1.75;font-size:17px}
 html[dir=ltr] body{font-size:16px}
 img{max-width:100%;display:block}
 a{color:inherit;text-decoration:none}
@@ -32,8 +32,8 @@ nav a:hover,nav a.active{background:var(--orange);color:#160b02}
 
 /* hero */
 .hero{position:relative;min-height:calc(100vh - 76px);display:flex;align-items:center;overflow:hidden;
-  background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.75) 55%,rgba(10,10,10,.55) 100%),url(../images/hero.jpg) center/cover}
-html[dir=rtl] .hero{background:linear-gradient(270deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.75) 55%,rgba(10,10,10,.55) 100%),url(../images/hero.jpg) center/cover}
+  background:linear-gradient(90deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.75) 55%,rgba(10,10,10,.55) 100%),url(../images/hero.webp) center/cover}
+html[dir=rtl] .hero{background:linear-gradient(270deg,rgba(10,10,10,.92) 0%,rgba(10,10,10,.75) 55%,rgba(10,10,10,.55) 100%),url(../images/hero.webp) center/cover}
 .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-top:60px;padding-bottom:60px}
 .hero h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,6vw,76px);line-height:1.15;color:var(--text)}
 .hero h1 span{color:var(--orange)}
@@ -48,10 +48,10 @@ html[dir=rtl] .hero{background:linear-gradient(270deg,rgba(10,10,10,.92) 0%,rgba
 
 /* page hero (inner pages) */
 .page-hero{padding:90px 0 70px;text-align:center;border-bottom:2px dashed rgba(242,118,26,.5);
-  background:linear-gradient(rgba(12,12,12,.78),rgba(12,12,12,.88)),url(../images/quilt-black.jpg) center/cover}
+  background:linear-gradient(rgba(12,12,12,.78),rgba(12,12,12,.88)),url(../images/quilt-black.webp) center/cover}
 .page-hero h1{font-family:var(--display);font-weight:400;font-size:clamp(36px,5vw,60px);color:var(--orange);line-height:1.2}
 .page-hero p{color:var(--muted);font-size:19px;max-width:720px;margin:12px auto 0}
-.page-hero.orange{background:linear-gradient(rgba(20,10,2,.55),rgba(20,10,2,.72)),url(../images/quilt-orange.jpg) center/cover}
+.page-hero.orange{background:linear-gradient(rgba(20,10,2,.55),rgba(20,10,2,.72)),url(../images/quilt-orange.webp) center/cover}
 .page-hero.orange h1{color:#fff}
 .page-hero.orange p{color:#ffe3c9}
 .badge{display:inline-block;background:var(--orange);color:#160b02;font-weight:800;font-size:13px;padding:4px 14px;border-radius:999px;margin-bottom:14px}
@@ -79,7 +79,7 @@ section{padding:84px 0}
 /* gallery / photo slots */
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .ph{position:relative;aspect-ratio:4/3;border-radius:var(--radius);overflow:hidden;border:2px solid var(--line);
-  background:linear-gradient(rgba(10,10,10,.55),rgba(10,10,10,.7)),url(../images/quilt-black.jpg) center/cover}
+  background:linear-gradient(rgba(10,10,10,.55),rgba(10,10,10,.7)),url(../images/quilt-black.webp) center/cover}
 .ph img{width:100%;height:100%;object-fit:cover;transition:.4s}
 .ph:hover img{transform:scale(1.05)}
 .ph .cap{position:absolute;inset:auto 0 0 0;padding:12px 16px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700}
@@ -88,7 +88,7 @@ section{padding:84px 0}
 
 /* split blocks */
 .split{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
-.split .art{border-radius:var(--radius);overflow:hidden;border:2px solid var(--orange);aspect-ratio:4/3;background:url(../images/quilt-orange.jpg) center/cover;display:grid;place-items:center}
+.split .art{border-radius:var(--radius);overflow:hidden;border:2px solid var(--orange);aspect-ratio:4/3;background:url(../images/quilt-orange.webp) center/cover;display:grid;place-items:center}
 .split .art img{width:62%;filter:drop-shadow(0 14px 30px rgba(0,0,0,.6))}
 .split h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,3.6vw,44px);line-height:1.25;margin-bottom:14px}
 .split h2 span{color:var(--orange)}
@@ -104,7 +104,7 @@ section{padding:84px 0}
 .mv .card p{font-size:17.5px;color:var(--text)}
 
 /* expansion strip */
-.strip{background:linear-gradient(rgba(25,12,2,.5),rgba(25,12,2,.6)),url(../images/quilt-orange.jpg) center/cover;padding:60px 0;border-top:2px dashed #1a0d03;border-bottom:2px dashed #1a0d03}
+.strip{background:linear-gradient(rgba(25,12,2,.5),rgba(25,12,2,.6)),url(../images/quilt-orange.webp) center/cover;padding:60px 0;border-top:2px dashed #1a0d03;border-bottom:2px dashed #1a0d03}
 .strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:26px;flex-wrap:wrap}
 .strip h2{font-family:var(--display);font-weight:400;font-size:clamp(28px,3.4vw,40px);color:#fff;line-height:1.3}
 .strip p{color:#ffe7d2;font-size:18px}
@@ -179,3 +179,10 @@ footer{background:#0c0c0c;border-top:2px dashed rgba(242,118,26,.55);padding:50p
   .hero{min-height:auto}
 }
 html[dir=ltr] .fa-arrow-left{transform:scaleX(-1)}
+
+.gallery.work{grid-template-columns:repeat(4,1fr)}
+.gallery.work .ph{aspect-ratio:3/4}
+.gallery.work .ph:first-child{grid-row:span 2;aspect-ratio:auto}
+@media (max-width:980px){.gallery.work{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.gallery.work{grid-template-columns:repeat(2,1fr);gap:10px}.gallery.work .ph .cap{font-size:13px;padding:8px 10px}}
+.ph:not(.empty) .cap i{display:none}
