@@ -62,7 +62,7 @@
         return;
       }
       err.textContent = '';
-      var text = (en ? 'Hello ALM,\n' : 'السلام عليكم ALM،\n') +
+      var text = (en ? 'Hello ا ل م,\n' : 'السلام عليكم ا ل م،\n') +
         (en ? 'Name: ' : 'الاسم: ') + name + '\n' +
         (en ? 'Phone: ' : 'الجوال: ') + phone + '\n' +
         (en ? 'Request: ' : 'نوع الطلب: ') + type + '\n\n' + msg;
