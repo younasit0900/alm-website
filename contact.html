@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تواصل معنا | ALM للتنجيد</title>
+<meta name="title-en" content="Contact us | ALM upholstery">
+<meta name="description" content="تواصل مع ALM لتنجيد مقاعد السيارات: الجوال، واتساب، والموقع في الصناعية بالرياض.">
+<meta name="theme-color" content="#141414">
+<meta property="og:title" content="تواصل معنا | ALM للتنجيد">
+<meta property="og:description" content="تواصل مع ALM لتنجيد مقاعد السيارات: الجوال، واتساب، والموقع في الصناعية بالرياض.">
+<meta property="og:image" content="images/logo.png">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/logo-192.png">
+<link rel="stylesheet" href="vendor/fontawesome/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/logo.png" alt="ALM logo">
+    <span><b>ALM</b><small data-en="Car seat upholstery">تنجيد مقاعد السيارات</small></span></a>
+  <nav id="nav"><ul><li><a href="index.html" data-en="Home">الرئيسية</a></li><li><a href="about.html" data-en="About us">من نحن</a></li><li><a href="production.html" data-en="Sanaiyah Musa plant">مصنع صناعية موسى</a></li><li><a href="contact.html" class="active" data-en="Contact us">تواصل معنا</a></li><li><button class="lang" id="langBtn" type="button">English</button></li></ul></nav>
+  <button class="burger" id="burger" type="button" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+</div></header>
+
+<div class="page-hero"><div class="wrap">
+  <h1 data-en="Contact us">تواصل معنا</h1>
+  <p data-en="For a quote, a booking or a business partnership, we reply quickly on WhatsApp.">لطلب عرض سعر أو حجز موعد أو مناقشة شراكة عمل، نرد عليك بسرعة عبر واتساب.</p>
+</div></div>
+
+<section><div class="wrap contact-grid">
+  <div class="card rv">
+    <div class="info-item"><div class="ic"><i class="fa-solid fa-phone"></i></div><div><small data-en="Phone">الجوال</small><b><a class="ltr" href="tel:+966567015017">056 701 5017</a></b></div></div>
+    <div class="info-item"><div class="ic"><i class="fa-brands fa-whatsapp"></i></div><div><small data-en="WhatsApp">واتساب</small><b><a href="https://wa.me/message/JV7CC5BDMEC2J1" target="_blank" rel="noopener" data-en="Chat with us">ابدأ المحادثة</a></b></div></div>
+    <div class="info-item"><div class="ic"><i class="fa-solid fa-location-dot"></i></div><div><small data-en="Workshop">الورشة</small><b data-en="Zaid Ibn Harithah St, Al Sina'iyah, Riyadh">شارع زيد بن حارثة، الصناعية، الرياض</b></div></div>
+    <div class="info-item"><div class="ic"><i class="fa-solid fa-industry"></i></div><div><small data-en="Production site (coming soon)">موقع الإنتاج (قريباً)</small><b data-en="Sanaiyah Musa, Riyadh">صناعية موسى، الرياض</b></div></div>
+  </div>
+  <div class="card rv">
+    <h3 data-en="Send us a message">أرسل رسالتك</h3>
+    <p data-en="Your message opens in WhatsApp, ready to send.">تُفتح رسالتك في واتساب جاهزة للإرسال.</p>
+    <form id="contactForm" novalidate>
+      <div class="row">
+        <div><label for="name" data-en="Name">الاسم</label><input id="name" name="name" placeholder="محمد أحمد" data-en-ph="Mohammed Ahmed"></div>
+        <div><label for="phone" data-en="Mobile">الجوال</label><input id="phone" name="phone" type="tel" placeholder="05xxxxxxxx" data-en-ph="05xxxxxxxx"></div>
+      </div>
+      <label for="type" data-en="Request type">نوع الطلب</label>
+      <select id="type" name="type">
+        <option data-en="Seat covering">تلبيس المقاعد</option>
+        <option data-en="Full reupholstery">تنجيد كامل</option>
+        <option data-en="Repair">إصلاح وترميم</option>
+        <option data-en="Fleet or company contract">عقد شركة أو أسطول</option>
+        <option data-en="Partnership">شراكة</option>
+      </select>
+      <label for="message" data-en="Message">الرسالة</label>
+      <textarea id="message" name="message" placeholder="نوع السيارة والموديل وما تحتاجه" data-en-ph="Car make, model and what you need"></textarea>
+      <div class="err" id="formErr" role="alert"></div>
+      <button class="btn btn-main" type="submit"><i class="fa-brands fa-whatsapp"></i><span data-en="Send on WhatsApp">أرسل عبر واتساب</span></button>
+    </form>
+  </div>
+</div></section>
+
+<section class="map">
+  <div class="wrap map-bar">
+    <h3 data-en="Find us on the map">موقعنا على الخريطة</h3>
+    <a class="btn btn-ghost" href="https://maps.app.goo.gl/cLiPGExVPKHo9aus7" target="_blank" rel="noopener"><i class="fa-solid fa-diamond-turn-right"></i><span data-en="Get directions">الاتجاهات</span></a>
+  </div>
+  <iframe src="https://maps.google.com/maps?q=Zaid%20Ibn%20Harithah%20St%2C%20Al%20Sina'iyah%2C%20Riyadh&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="ALM location map" allowfullscreen></iframe>
+</section>
+<footer><div class="wrap">
+  <div class="foot">
+    <div>
+      <a class="brand" href="index.html"><img src="images/logo.png" alt="ALM logo"><span><b>ALM</b><small data-en="Car seat upholstery">تنجيد مقاعد السيارات</small></span></a>
+      <p style="margin-top:14px" data-en="High-quality car seat upholstery with precise workmanship, for individuals, companies and the vehicle industry across Saudi Arabia.">تنجيد مقاعد السيارات بجودة عالية ودقة في العمل، للأفراد والشركات وقطاع السيارات في جميع أنحاء المملكة.</p>
+    </div>
+    <div>
+      <h4 data-en="Pages">الصفحات</h4>
+      <ul><li><a href="index.html" data-en="Home">الرئيسية</a></li><li><a href="about.html" data-en="About us">من نحن</a></li><li><a href="production.html" data-en="Sanaiyah Musa plant">مصنع صناعية موسى</a></li><li><a href="contact.html" data-en="Contact us">تواصل معنا</a></li></ul>
+    </div>
+    <div>
+      <h4 data-en="Contact">التواصل</h4>
+      <ul>
+        <li><a href="tel:+966567015017"><i class="fa-solid fa-phone"></i> <span class="ltr">056 701 5017</span></a></li>
+        <li><a href="https://wa.me/message/JV7CC5BDMEC2J1" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> <span data-en="WhatsApp">واتساب</span></a></li>
+        <li><a href="https://maps.app.goo.gl/cLiPGExVPKHo9aus7" target="_blank" rel="noopener"><i class="fa-solid fa-location-dot"></i> <span data-en="Zaid Ibn Harithah St, Al Sina'iyah, Riyadh">شارع زيد بن حارثة، الصناعية، الرياض</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">© <span id="yr">2026</span> ALM — <span data-en="All rights reserved">جميع الحقوق محفوظة</span></div>
+</div></footer>
+<a class="wa-float" href="https://wa.me/message/JV7CC5BDMEC2J1" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+<script src="js/main.js"></script>
+<script>document.getElementById('yr').textContent=new Date().getFullYear()</script>
+</body>
+</html>
